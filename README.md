@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hi there, I'm Narmadha 👋
+
+🎓 3rd Year B.Tech IT Student  
+💻 Curious Learner | Driven by Technology  
+🌱 Currently learning Backend Development  
+🚀 Exploring Python, SQL, Git & Web Development
 
 <!--
 **hirefit/hirefit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
